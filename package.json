@@ -1,0 +1,18 @@
+{
+  "name": "repopulse-web",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "RepoPulse - Popular GitHub Repository Discovery Platform",
+  "engines": {
+    "node": ">=18.11.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "start": "node backend/server.js",
+    "build": "npm --prefix frontend run build",
+    "build:prod": "npm run install:all && npm run build",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "test": "node scripts/verify.mjs"
+  }
+}
